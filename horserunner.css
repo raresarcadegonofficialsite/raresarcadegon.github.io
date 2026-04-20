@@ -1,0 +1,141 @@
+/* FONT ARCADE */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #1a0f00; /* maro închis, western night */
+    font-family: 'Press Start 2P', cursive;
+    color: #ffdd55;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* CRT overlay */
+.crt {
+    pointer-events: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:
+        repeating-linear-gradient(
+            to bottom,
+            rgba(255,255,255,0.03) 0px,
+            rgba(255,255,255,0.03) 2px,
+            transparent 2px,
+            transparent 4px
+        );
+    animation: flicker 0.15s infinite;
+    z-index: 999;
+}
+
+@keyframes flicker {
+    0% { opacity: 0.9; }
+    50% { opacity: 1; }
+    100% { opacity: 0.85; }
+}
+
+/* BANNER MIC (45%) */
+.banner {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.banner img {
+    width: 45%;
+    max-width: 600px;
+    image-rendering: pixelated;
+}
+
+/* MENIU – RIDIC TOT TEXTUL */
+.menu {
+    margin-top: -10px; /* îl ridicăm */
+}
+
+/* TITLU – RIDICAT */
+.title {
+    font-size: 48px;
+    margin-top: -10px;
+    margin-bottom: 25px;
+    text-shadow:
+        0 0 10px #ffdd55,
+        0 0 20px #ffdd55,
+        0 0 40px #ffbb00;
+}
+
+/* LISTA DE OPȚIUNI */
+.menu-options {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-options li {
+    font-size: 22px;
+    margin: 20px 0;
+    cursor: pointer;
+    color: #ffdd55;
+    padding: 10px 0;
+    border: 3px solid #ffdd55;
+    width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+    background: #2a1a00;
+    transition: 0.2s;
+    box-shadow: 0 0 10px #ffdd55;
+}
+
+.menu-options li:hover {
+    background: #ffdd55;
+    color: #2a1a00;
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ffdd55;
+}
+
+.banner img {
+    width: 45%;
+    max-width: 600px;
+    image-rendering: pixelated;
+    animation: bannerGlow 2.5s infinite alternate;
+}
+
+@keyframes bannerGlow {
+    0% {
+        filter: drop-shadow(0 0 5px #ffdd55)
+                drop-shadow(0 0 10px #ffbb33)
+                drop-shadow(0 0 15px #ff8800);
+    }
+    100% {
+        filter: drop-shadow(0 0 15px #ffdd55)
+                drop-shadow(0 0 30px #ffbb33)
+                drop-shadow(0 0 45px #ff8800);
+    }
+}
+
+.return-btn {
+    margin-top: 30px;
+    padding: 10px 0;
+    width: 320px;
+    font-family: 'Press Start 2P';
+    font-size: 22px;
+    background: #2a1a00;
+    color: #ffdd55;
+    border: 3px solid #ffdd55;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 0 10px #ffdd55;
+    transition: 0.2s;
+}
+
+.return-btn:hover {
+    background: #ffdd55;
+    color: #2a1a00;
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ffdd55;
+}
+

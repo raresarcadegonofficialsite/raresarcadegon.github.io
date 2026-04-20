@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at center, #0a0a0a 0%, #000 100%);
+    font-family: 'Press Start 2P', cursive;
+    color: #fff;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* CRT scanlines */
+.scanlines {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        to bottom,
+        rgba(255,255,255,0.03) 0px,
+        rgba(255,255,255,0.03) 2px,
+        transparent 2px,
+        transparent 4px
+    );
+    z-index: 999;
+}
+
+.title {
+    margin-top: 40px;
+    font-size: 58px;
+    color: #00eaff;
+    text-shadow:
+        0 0 10px #00eaff,
+        0 0 20px #00eaff,
+        0 0 40px #00eaff,
+        0 0 80px #00eaff;
+    animation: neonPulse 2s infinite alternate;
+}
+
+@keyframes neonPulse {
+    from { text-shadow: 0 0 10px #00eaff; }
+    to   { text-shadow: 0 0 40px #00eaff, 0 0 80px #00eaff; }
+}
+
+.games-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 60px;
+    gap: 40px;
+}
+
+.game-card {
+    background: rgba(20, 20, 20, 0.9);
+    width: 300px;
+    padding: 25px;
+    border-radius: 15px;
+    border: 3px solid #ff00ff;
+    box-shadow: 0 0 20px #ff00ff;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 40px #ff00ff;
+}
+
+.play-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #ff0044;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #ff0044;
+    transition: 0.2s;
+}
+
+.play-btn:hover {
+    background: #ff0066;
+    box-shadow: 0 0 25px #ff0066;
+}
+
+footer {
+    margin-top: 80px;
+    padding: 20px;
+    font-size: 12px;
+    opacity: 0.5;
+}
