@@ -1,0 +1,28 @@
+# Rares' Arcade 🎮
+
+A retro‑style web arcade created by me.  
+This project includes small browser games, neon aesthetics, CRT effects, and a classic 80s arcade vibe.
+
+## 🚀 Live Demo
+https://raresandrei.github.io
+
+## 📁 Project Structure
+- `index.html` — main page
+- `/assets` — images, icons, logo
+- `/css` — stylesheets
+- `/js` — scripts
+
+## 🕹 Features
+- Retro neon UI
+- CRT scanline effects
+- Animated game cards
+- Custom logo and visuals
+- HorseRunner mini‑game
+
+## 🔒 License
+This project is protected under **All Rights Reserved**.  
+No copying, modification, or redistribution is allowed without explicit permission.
+
+## 📌 Notes
+This repository is for personal projects only.  
+No collaborations or external contributions are accepted.
